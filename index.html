@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Raghuram Pulijala is an engineering leader at OneTrust with a background in DevOps, platform engineering, and technical coaching.">
+<meta name="theme-color" content="#131615">
+<title>Raghuram Pulijala — Engineering Leader &amp; Coach</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --background: #131615;
+    --panel: #1a1e1b;
+    --ink: #f5f3e9;
+    --muted: #b5bdb3;
+    --line: #383f37;
+    --green: #c0ef8b;
+    --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    font: 16px/1.6 system-ui, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--ink); }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:hover { color: var(--green); }
+  :focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+  .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+  .skip { position: absolute; top: 8px; left: 8px; padding: 8px; background: var(--background); transform: translateY(-160%); }
+  .skip:focus { transform: none; z-index: 3; }
+  .topbar { border-bottom: 1px solid var(--line); }
+  .topbar .wrap { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .brand { font: 700 .94rem var(--mono); white-space: nowrap; }
+  .brand span, .kicker, .prompt { color: var(--green); }
+  .topbar a, .button { text-decoration: none; }
+  nav { display: flex; gap: clamp(12px, 2.5vw, 28px); flex-wrap: wrap; font-size: .87rem; color: var(--muted); }
+  .hero { padding-block: clamp(56px, 9vw, 120px); display: grid; grid-template-columns: 1.16fr 1fr; align-items: center; gap: clamp(28px, 6vw, 76px); }
+  .kicker { font: .76rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .13em; margin: 0 0 16px; }
+  h1, h2, h3, p { margin-top: 0; }
+  h1 { font-size: clamp(3.35rem, 6.5vw, 6.3rem); font-weight: 680; line-height: .94; letter-spacing: -.07em; margin-bottom: 28px; }
+  h1 span { display: block; }
+  .intro { font-size: clamp(1.03rem, 1.7vw, 1.22rem); color: var(--muted); max-width: 39ch; }
+  .intro strong { color: var(--ink); font-weight: 600; }
+  .actions { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .button { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 6px; font-size: .9rem; font-weight: 650; }
+  .primary { color: #172012; background: var(--green); border-color: var(--green); }
+  .primary:hover { color: #172012; background: #d9ffb1; }
+  .console { min-width: 0; border-radius: 12px; border: 1px solid #4b5646; background: #171c17; box-shadow: 0 18px 75px #080b0860; font: .85rem/1.6 var(--mono); }
+  .console-bar { display: flex; justify-content: space-between; align-items: center; padding: 13px 17px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .73rem; }
+  .console-bar span:first-child::before { content: "●"; color: var(--green); margin-right: 9px; }
+  .console-body { padding: 20px; }
+  .console-heading { color: var(--green); margin-bottom: 14px; }
+  .term-output { min-height: 118px; margin: 0 0 18px; color: var(--ink); white-space: pre-line; overflow-wrap: anywhere; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips button { color: var(--muted); font: .74rem var(--mono); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; cursor: pointer; }
+  .chips button:hover { color: var(--green); border-color: var(--green); }
+  form { display: flex; align-items: center; gap: 9px; border-top: 1px solid var(--line); margin-top: 18px; padding-top: 14px; }
+  form input { background: transparent; color: var(--ink); border: none; font: inherit; min-width: 0; width: 100%; }
+  form input::placeholder { color: var(--muted); }
+  form button { background: none; color: var(--green); border: 0; font: inherit; cursor: pointer; padding: 6px; }
+  main > section:not(.hero) { border-top: 1px solid var(--line); padding-block: clamp(40px, 6vw, 76px); }
+  h2 { font-size: clamp(2rem, 4vw, 3.45rem); line-height: 1.05; letter-spacing: -.045em; margin-bottom: 16px; }
+  h3 { font-size: 1.08rem; line-height: 1.3; margin-bottom: 9px; }
+  .section-intro { color: var(--muted); max-width: 62ch; margin-bottom: 26px; }
+  .section-layout { display: grid; grid-template-columns: minmax(230px, 1fr) 1.75fr; gap: 42px; }
+  .timeline { list-style: none; margin: 0; padding: 0; }
+  .timeline li { display: grid; grid-template-columns: 115px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .timeline li:first-child { padding-top: 2px; }
+  .timeline li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .timeline p, .card p { color: var(--muted); margin-bottom: 0; }
+  .date { color: var(--green); font: .76rem/1.7 var(--mono); padding-top: 2px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .card { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); padding: 20px; }
+  .card p { font-size: .91rem; }
+  .contact { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 30px; }
+  .contact p:last-child { margin-bottom: 0; }
+  footer { border-top: 1px solid var(--line); padding-block: 22px; color: var(--muted); font: .78rem var(--mono); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 800px) {
+    .hero, .section-layout { grid-template-columns: 1fr; }
+    .section-layout { gap: 12px; }
+  }
+  @media (max-width: 560px) {
+    .wrap { width: calc(100% - 36px); }
+    .topbar .wrap { align-items: flex-start; flex-direction: column; gap: 10px; padding-block: 16px; }
+    .cards { grid-template-columns: 1fr; }
+    .timeline li { grid-template-columns: 1fr; gap: 5px; }
+    .console-body { padding: 15px; }
+  }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><span>&gt;_</span> raghuram</a>
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#training">Coaching</a>
+      <a href="#lab">AI Lab</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <p class="kicker">Engineering leadership · DevOps · Coaching</p>
+      <h1 id="name">Raghuram <span>Pulijala</span></h1>
+      <p class="intro">I build and operate enterprise platforms, and I coach the engineers who keep them running. I lead <strong>Detection &amp; Discovery at OneTrust</strong> across Data Discovery and AI Governance.</p>
+      <div class="actions">
+        <a class="button primary" href="#experience">Explore my work ↓</a>
+        <a class="button" href="#training">Coaching &amp; training</a>
+      </div>
+    </div>
+    <aside class="console" aria-label="Interactive portfolio terminal">
+      <div class="console-bar"><span>portfolio terminal</span><span>~/raghuram</span></div>
+      <div class="console-body">
+        <div class="console-heading" id="command-display">$ whoami</div>
+        <p class="term-output" id="term-output" role="status" aria-atomic="true">Raghuram Pulijala
+Engineering leader &amp; technical coach
+Platform engineering · Kubernetes · DevOps
+Cumming, Georgia</p>
+        <div id="controls" hidden>
+          <div class="chips" aria-label="Suggested commands">
+            <button type="button" data-command="help">help</button>
+            <button type="button" data-command="experience">experience</button>
+            <button type="button" data-command="training">training</button>
+            <button type="button" data-command="now">now</button>
+          </div>
+          <form id="command-form">
+            <label for="command" class="prompt">$</label>
+            <input id="command" aria-label="Terminal command" placeholder="Type a command…" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80">
+            <button type="submit">Run ↵</button>
+          </form>
+        </div>
+      </div>
+    </aside>
+  </section>
+  <section id="experience" class="section-layout" aria-labelledby="experience-title">
+    <div>
+      <p class="kicker">Experience</p>
+      <h2 id="experience-title">From automation to engineering leadership</h2>
+      <p class="section-intro">My work has taken me from automating tests and releases to helping teams run distributed software in the cloud and in customer environments.</p>
+    </div>
+    <ol class="timeline">
+      <li><span class="date">2026–present</span><div><h3>Senior Manager, Software Engineering · OneTrust</h3><p>I lead Detection &amp; Discovery across Data Discovery and AI Governance.</p></div></li>
+      <li><span class="date">2021–2026</span><div><h3>Principal → Senior Principal DevOps Engineer · OneTrust</h3><p>I worked on architecture, deployments, and production support for Kubernetes-based enterprise Data Discovery across cloud and on-premises environments.</p></div></li>
+      <li><span class="date">2017–2020</span><div><h3>DevOps Engineer · Philips</h3><p>I built CI/CD pipelines for Spring Boot microservices, automated infrastructure, and added post-deployment health checks.</p></div></li>
+      <li><span class="date">2010–2017</span><div><h3>Automation, build &amp; release engineering</h3><p>At nextSource, InComm, InterCall, Charles Schwab, and CenturyLink, I worked across release tooling, software configuration, database regression testing, and QA automation.</p></div></li>
+    </ol>
+  </section>
+  <section id="training" aria-labelledby="training-title">
+    <p class="kicker">Coaching &amp; training</p>
+    <h2 id="training-title">I enjoy helping engineers learn.</h2>
+    <p class="section-intro">I’ve delivered training in DevOps, QA automation, and the software development lifecycle. I enjoy connecting the tools engineers use every day with the decisions teams make about how to ship and operate software.</p>
+    <div class="cards">
+      <article class="card"><h3>DevOps &amp; CI/CD</h3><p>Build pipelines, deployment automation, and the checks that help teams release with confidence.</p></article>
+      <article class="card"><h3>QA automation</h3><p>Test frameworks, regression coverage, and where automated checks fit in the delivery process.</p></article>
+      <article class="card"><h3>Software development lifecycle</h3><p>How development, QA, release management, and operations work together from planning to production.</p></article>
+    </div>
+  </section>
+  <section id="lab" class="section-layout" aria-labelledby="lab-title">
+    <div>
+      <p class="kicker">AI Lab</p>
+      <h2 id="lab-title">What I’m exploring</h2>
+    </div>
+    <article class="card">
+      <p class="kicker" style="color: var(--green); margin-bottom: 10px;">Product idea</p>
+      <h3>Deployment readiness for customer-hosted software</h3>
+      <p>Could an AI-assisted tool turn sanitized configuration and environment details into a clear list of deployment prerequisites, gaps, and next steps? I’m interested in finding out where that would save platform and support teams time.</p>
+    </article>
+  </section>
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div>
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Let’s talk.</h2>
+      <p class="section-intro">I’d like to hear what your team is building, teaching, or trying to make easier to operate.</p>
+    </div>
+    <a class="button primary" href="https://www.linkedin.com/in/raghurampulijala/">Connect on LinkedIn ↗</a>
+  </section>
+</main>
+<footer><div class="wrap"><span>Raghuram Pulijala · Georgia, USA</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+  const form = document.querySelector('#command-form');
+  const input = document.querySelector('#command');
+  const display = document.querySelector('#command-display');
+  const output = document.querySelector('#term-output');
+  const controls = document.querySelector('#controls');
+  const commands = new Map([
+    ['whoami', output.textContent],
+    ['help', 'whoami     Short bio\nexperience Career highlights\ntraining   Coaching & training\nnow        AI Lab\ncontact    Find me on LinkedIn\nclear      Clear the terminal'],
+    ['experience', 'OneTrust: Senior Manager, Software Engineering\nPreviously: Principal and Senior Principal DevOps Engineer\nBackground: Kubernetes, hybrid deployments, CI/CD, and production reliability.'],
+    ['training', 'I coach engineers and have delivered training on DevOps, QA automation, and the software development lifecycle. See Coaching for topics.'],
+    ['now', 'I’m exploring practical AI for platform operations, starting with deployment readiness for customer-hosted software.'],
+    ['contact', 'Use the LinkedIn link in the Contact section to connect.'],
+    ['clear', '']
+  ]);
+  function runCommand(value) {
+    const command = value.trim().toLowerCase();
+    if (!command) return;
+    display.textContent = command === 'clear' ? '$' : '$ ' + command;
+    output.textContent = commands.get(command) ?? 'Unknown command. Type help to see available commands.';
+  }
+  controls.addEventListener('click', (event) => {
+    const command = event.target.closest('button[data-command]');
+    if (command) runCommand(command.dataset.command);
+  });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    runCommand(input.value);
+    input.value = '';
+    input.focus();
+  });
+  controls.hidden = false;
+</script>
+</body>
+</html>
