@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Raghuram Pulijala is an engineering leader at OneTrust with a background in DevOps, platform engineering, and technical coaching.">
+<meta name="description" content="Raghuram Pulijala leads engineering at OneTrust and works across enterprise deployments, production troubleshooting, AI-assisted engineering, and technical coaching.">
 <meta name="theme-color" content="#131615">
 <title>Raghuram Pulijala — Engineering Leader &amp; Coach</title>
 <style>
@@ -93,6 +93,7 @@
   <div class="wrap">
     <a class="brand" href="#top"><span>&gt;_</span> raghuram</a>
     <nav aria-label="Main">
+      <a href="#selected-work">Selected Work</a>
       <a href="#experience">Experience</a>
       <a href="#training">Coaching</a>
       <a href="#lab">AI Lab</a>
@@ -105,9 +106,9 @@
     <div>
       <p class="kicker">Engineering leadership · DevOps · Coaching</p>
       <h1 id="name">Raghuram <span>Pulijala</span></h1>
-      <p class="intro">I build and operate enterprise platforms, and I coach the engineers who keep them running. I lead <strong>Detection &amp; Discovery at OneTrust</strong> across Data Discovery and AI Governance.</p>
+      <p class="intro">I help enterprise customers get complex software into production and keep it running. I lead <strong>Detection &amp; Discovery at OneTrust</strong> across Data Discovery and AI Governance, and I coach engineers in how to build, validate, and operate software.</p>
       <div class="actions">
-        <a class="button primary" href="#experience">Explore my work ↓</a>
+        <a class="button primary" href="#selected-work">Explore my work ↓</a>
         <a class="button" href="#training">Coaching &amp; training</a>
       </div>
     </div>
@@ -122,6 +123,7 @@ Cumming, Georgia</p>
         <div id="controls" hidden>
           <div class="chips" aria-label="Suggested commands">
             <button type="button" data-command="help">help</button>
+            <button type="button" data-command="work">work</button>
             <button type="button" data-command="experience">experience</button>
             <button type="button" data-command="training">training</button>
             <button type="button" data-command="now">now</button>
@@ -134,6 +136,25 @@ Cumming, Georgia</p>
         </div>
       </div>
     </aside>
+  </section>
+  <section id="selected-work" aria-labelledby="selected-work-title">
+    <p class="kicker">Selected work</p>
+    <h2 id="selected-work-title">From proof of concept to production</h2>
+    <p class="section-intro">Across nearly six years at OneTrust, I’ve worked directly with enterprise customers from early technical evaluations through production support. My role has included hands-on engineering, technical leadership, and delivery as an engineering manager.</p>
+    <div class="cards">
+      <article class="card"><h3>Proofs of concept &amp; security reviews</h3><p>As an individual contributor, I helped deliver at least a dozen successful proofs of concept with sales and solutions engineering. I worked directly with customer architecture and security teams to explain how the platform worked and assess its fit in their environments.</p></article>
+      <article class="card"><h3>Customer-specific deployments</h3><p>I worked with client architects to design and configure deployments around their infrastructure, security requirements, and operational constraints, including complex on-premises and hybrid environments.</p></article>
+      <article class="card"><h3>Production troubleshooting</h3><p>I joined customers and support teams in live debugging sessions to distinguish product defects from infrastructure and configuration issues and determine what needed to change.</p></article>
+    </div>
+  </section>
+  <section id="engineering" aria-labelledby="engineering-title">
+    <p class="kicker">Internal engineering</p>
+    <h2 id="engineering-title">AI for support, validation, and remediation</h2>
+    <div class="cards">
+      <article class="card"><h3>AI agents for support</h3><p>I built agents for internal customer support teams and helped debug agents in the product.</p></article>
+      <article class="card"><h3>AI-assisted software delivery</h3><p>I improved QA automation and validation as AI-assisted development became part of our software delivery lifecycle.</p></article>
+      <article class="card"><h3>Vulnerability remediation</h3><p>I built internal command-line agents to automate parts of CVE remediation and worked with our security teams to harden on-premises components.</p></article>
+    </div>
   </section>
   <section id="experience" class="section-layout" aria-labelledby="experience-title">
     <div>
@@ -187,7 +208,8 @@ Cumming, Georgia</p>
   const controls = document.querySelector('#controls');
   const commands = new Map([
     ['whoami', output.textContent],
-    ['help', 'whoami     Short bio\nexperience Career highlights\ntraining   Coaching & training\nnow        AI Lab\ncontact    Find me on LinkedIn\nclear      Clear the terminal'],
+    ['help', 'whoami     Short bio\nwork       Selected work\nexperience Career highlights\ntraining   Coaching & training\nnow        AI Lab\ncontact    Find me on LinkedIn\nclear      Clear the terminal'],
+    ['work', 'Enterprise proofs of concept, customer-specific deployments, and production troubleshooting. I also build internal AI agents for support and vulnerability remediation. See Selected Work for details.'],
     ['experience', 'OneTrust: Senior Manager, Software Engineering\nPreviously: Principal and Senior Principal DevOps Engineer\nBackground: Kubernetes, hybrid deployments, CI/CD, and production reliability.'],
     ['training', 'I coach engineers and have delivered training on DevOps, QA automation, and the software development lifecycle. See Coaching for topics.'],
     ['now', 'I’m exploring practical AI for platform operations, starting with deployment readiness for customer-hosted software.'],
